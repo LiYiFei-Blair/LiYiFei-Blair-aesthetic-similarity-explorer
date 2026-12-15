@@ -1,0 +1,781 @@
+query_index,method_pair,shared_recommendations,overlap_ratio
+206,Colour features vs Pixel-level features,2,0.2
+206,Colour features vs CNN embeddings,5,0.5
+206,Colour features vs Aesthetic Affinity Lens,2,0.2
+206,Pixel-level features vs CNN embeddings,2,0.2
+206,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+206,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+148,Colour features vs Pixel-level features,0,0.0
+148,Colour features vs CNN embeddings,0,0.0
+148,Colour features vs Aesthetic Affinity Lens,2,0.2
+148,Pixel-level features vs CNN embeddings,0,0.0
+148,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+148,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+198,Colour features vs Pixel-level features,0,0.0
+198,Colour features vs CNN embeddings,0,0.0
+198,Colour features vs Aesthetic Affinity Lens,0,0.0
+198,Pixel-level features vs CNN embeddings,1,0.1
+198,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+198,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+217,Colour features vs Pixel-level features,0,0.0
+217,Colour features vs CNN embeddings,1,0.1
+217,Colour features vs Aesthetic Affinity Lens,1,0.1
+217,Pixel-level features vs CNN embeddings,2,0.2
+217,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+217,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+236,Colour features vs Pixel-level features,2,0.2
+236,Colour features vs CNN embeddings,1,0.1
+236,Colour features vs Aesthetic Affinity Lens,2,0.2
+236,Pixel-level features vs CNN embeddings,0,0.0
+236,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+236,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+238,Colour features vs Pixel-level features,2,0.2
+238,Colour features vs CNN embeddings,0,0.0
+238,Colour features vs Aesthetic Affinity Lens,4,0.4
+238,Pixel-level features vs CNN embeddings,2,0.2
+238,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+238,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+33,Colour features vs Pixel-level features,0,0.0
+33,Colour features vs CNN embeddings,1,0.1
+33,Colour features vs Aesthetic Affinity Lens,2,0.2
+33,Pixel-level features vs CNN embeddings,1,0.1
+33,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+33,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+186,Colour features vs Pixel-level features,1,0.1
+186,Colour features vs CNN embeddings,0,0.0
+186,Colour features vs Aesthetic Affinity Lens,1,0.1
+186,Pixel-level features vs CNN embeddings,2,0.2
+186,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+186,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+195,Colour features vs Pixel-level features,2,0.2
+195,Colour features vs CNN embeddings,1,0.1
+195,Colour features vs Aesthetic Affinity Lens,3,0.3
+195,Pixel-level features vs CNN embeddings,0,0.0
+195,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+195,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+112,Colour features vs Pixel-level features,0,0.0
+112,Colour features vs CNN embeddings,1,0.1
+112,Colour features vs Aesthetic Affinity Lens,3,0.3
+112,Pixel-level features vs CNN embeddings,0,0.0
+112,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+112,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+215,Colour features vs Pixel-level features,1,0.1
+215,Colour features vs CNN embeddings,1,0.1
+215,Colour features vs Aesthetic Affinity Lens,1,0.1
+215,Pixel-level features vs CNN embeddings,1,0.1
+215,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+215,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+35,Colour features vs Pixel-level features,1,0.1
+35,Colour features vs CNN embeddings,2,0.2
+35,Colour features vs Aesthetic Affinity Lens,3,0.3
+35,Pixel-level features vs CNN embeddings,1,0.1
+35,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+35,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+210,Colour features vs Pixel-level features,0,0.0
+210,Colour features vs CNN embeddings,2,0.2
+210,Colour features vs Aesthetic Affinity Lens,2,0.2
+210,Pixel-level features vs CNN embeddings,0,0.0
+210,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+210,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+179,Colour features vs Pixel-level features,3,0.3
+179,Colour features vs CNN embeddings,3,0.3
+179,Colour features vs Aesthetic Affinity Lens,4,0.4
+179,Pixel-level features vs CNN embeddings,0,0.0
+179,Pixel-level features vs Aesthetic Affinity Lens,5,0.5
+179,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+219,Colour features vs Pixel-level features,0,0.0
+219,Colour features vs CNN embeddings,2,0.2
+219,Colour features vs Aesthetic Affinity Lens,1,0.1
+219,Pixel-level features vs CNN embeddings,2,0.2
+219,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+219,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+182,Colour features vs Pixel-level features,0,0.0
+182,Colour features vs CNN embeddings,0,0.0
+182,Colour features vs Aesthetic Affinity Lens,1,0.1
+182,Pixel-level features vs CNN embeddings,0,0.0
+182,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+182,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+211,Colour features vs Pixel-level features,0,0.0
+211,Colour features vs CNN embeddings,0,0.0
+211,Colour features vs Aesthetic Affinity Lens,3,0.3
+211,Pixel-level features vs CNN embeddings,1,0.1
+211,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+211,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+133,Colour features vs Pixel-level features,1,0.1
+133,Colour features vs CNN embeddings,0,0.0
+133,Colour features vs Aesthetic Affinity Lens,1,0.1
+133,Pixel-level features vs CNN embeddings,2,0.2
+133,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+133,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+297,Colour features vs Pixel-level features,0,0.0
+297,Colour features vs CNN embeddings,0,0.0
+297,Colour features vs Aesthetic Affinity Lens,2,0.2
+297,Pixel-level features vs CNN embeddings,1,0.1
+297,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+297,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+260,Colour features vs Pixel-level features,0,0.0
+260,Colour features vs CNN embeddings,0,0.0
+260,Colour features vs Aesthetic Affinity Lens,0,0.0
+260,Pixel-level features vs CNN embeddings,0,0.0
+260,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+260,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+88,Colour features vs Pixel-level features,0,0.0
+88,Colour features vs CNN embeddings,0,0.0
+88,Colour features vs Aesthetic Affinity Lens,0,0.0
+88,Pixel-level features vs CNN embeddings,0,0.0
+88,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+88,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+77,Colour features vs Pixel-level features,3,0.3
+77,Colour features vs CNN embeddings,1,0.1
+77,Colour features vs Aesthetic Affinity Lens,3,0.3
+77,Pixel-level features vs CNN embeddings,1,0.1
+77,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+77,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+216,Colour features vs Pixel-level features,1,0.1
+216,Colour features vs CNN embeddings,0,0.0
+216,Colour features vs Aesthetic Affinity Lens,0,0.0
+216,Pixel-level features vs CNN embeddings,2,0.2
+216,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+216,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+220,Colour features vs Pixel-level features,0,0.0
+220,Colour features vs CNN embeddings,0,0.0
+220,Colour features vs Aesthetic Affinity Lens,1,0.1
+220,Pixel-level features vs CNN embeddings,0,0.0
+220,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+220,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+276,Colour features vs Pixel-level features,0,0.0
+276,Colour features vs CNN embeddings,1,0.1
+276,Colour features vs Aesthetic Affinity Lens,2,0.2
+276,Pixel-level features vs CNN embeddings,3,0.3
+276,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+276,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+14,Colour features vs Pixel-level features,0,0.0
+14,Colour features vs CNN embeddings,1,0.1
+14,Colour features vs Aesthetic Affinity Lens,3,0.3
+14,Pixel-level features vs CNN embeddings,2,0.2
+14,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+14,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+190,Colour features vs Pixel-level features,5,0.5
+190,Colour features vs CNN embeddings,3,0.3
+190,Colour features vs Aesthetic Affinity Lens,4,0.4
+190,Pixel-level features vs CNN embeddings,4,0.4
+190,Pixel-level features vs Aesthetic Affinity Lens,5,0.5
+190,CNN embeddings vs Aesthetic Affinity Lens,5,0.5
+15,Colour features vs Pixel-level features,0,0.0
+15,Colour features vs CNN embeddings,1,0.1
+15,Colour features vs Aesthetic Affinity Lens,1,0.1
+15,Pixel-level features vs CNN embeddings,0,0.0
+15,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+15,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+214,Colour features vs Pixel-level features,0,0.0
+214,Colour features vs CNN embeddings,0,0.0
+214,Colour features vs Aesthetic Affinity Lens,0,0.0
+214,Pixel-level features vs CNN embeddings,0,0.0
+214,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+214,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+171,Colour features vs Pixel-level features,0,0.0
+171,Colour features vs CNN embeddings,3,0.3
+171,Colour features vs Aesthetic Affinity Lens,0,0.0
+171,Pixel-level features vs CNN embeddings,0,0.0
+171,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+171,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+167,Colour features vs Pixel-level features,0,0.0
+167,Colour features vs CNN embeddings,1,0.1
+167,Colour features vs Aesthetic Affinity Lens,1,0.1
+167,Pixel-level features vs CNN embeddings,0,0.0
+167,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+167,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+197,Colour features vs Pixel-level features,1,0.1
+197,Colour features vs CNN embeddings,2,0.2
+197,Colour features vs Aesthetic Affinity Lens,3,0.3
+197,Pixel-level features vs CNN embeddings,0,0.0
+197,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+197,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+85,Colour features vs Pixel-level features,0,0.0
+85,Colour features vs CNN embeddings,0,0.0
+85,Colour features vs Aesthetic Affinity Lens,4,0.4
+85,Pixel-level features vs CNN embeddings,0,0.0
+85,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+85,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+242,Colour features vs Pixel-level features,0,0.0
+242,Colour features vs CNN embeddings,1,0.1
+242,Colour features vs Aesthetic Affinity Lens,1,0.1
+242,Pixel-level features vs CNN embeddings,2,0.2
+242,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+242,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+95,Colour features vs Pixel-level features,1,0.1
+95,Colour features vs CNN embeddings,1,0.1
+95,Colour features vs Aesthetic Affinity Lens,2,0.2
+95,Pixel-level features vs CNN embeddings,3,0.3
+95,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+95,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+9,Colour features vs Pixel-level features,2,0.2
+9,Colour features vs CNN embeddings,0,0.0
+9,Colour features vs Aesthetic Affinity Lens,0,0.0
+9,Pixel-level features vs CNN embeddings,1,0.1
+9,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+9,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+256,Colour features vs Pixel-level features,0,0.0
+256,Colour features vs CNN embeddings,0,0.0
+256,Colour features vs Aesthetic Affinity Lens,0,0.0
+256,Pixel-level features vs CNN embeddings,0,0.0
+256,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+256,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+282,Colour features vs Pixel-level features,0,0.0
+282,Colour features vs CNN embeddings,0,0.0
+282,Colour features vs Aesthetic Affinity Lens,0,0.0
+282,Pixel-level features vs CNN embeddings,2,0.2
+282,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+282,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+23,Colour features vs Pixel-level features,0,0.0
+23,Colour features vs CNN embeddings,1,0.1
+23,Colour features vs Aesthetic Affinity Lens,3,0.3
+23,Pixel-level features vs CNN embeddings,0,0.0
+23,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+23,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+234,Colour features vs Pixel-level features,0,0.0
+234,Colour features vs CNN embeddings,0,0.0
+234,Colour features vs Aesthetic Affinity Lens,2,0.2
+234,Pixel-level features vs CNN embeddings,1,0.1
+234,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+234,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+274,Colour features vs Pixel-level features,1,0.1
+274,Colour features vs CNN embeddings,0,0.0
+274,Colour features vs Aesthetic Affinity Lens,1,0.1
+274,Pixel-level features vs CNN embeddings,1,0.1
+274,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+274,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+158,Colour features vs Pixel-level features,0,0.0
+158,Colour features vs CNN embeddings,1,0.1
+158,Colour features vs Aesthetic Affinity Lens,2,0.2
+158,Pixel-level features vs CNN embeddings,0,0.0
+158,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+158,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+75,Colour features vs Pixel-level features,1,0.1
+75,Colour features vs CNN embeddings,0,0.0
+75,Colour features vs Aesthetic Affinity Lens,1,0.1
+75,Pixel-level features vs CNN embeddings,0,0.0
+75,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+75,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+130,Colour features vs Pixel-level features,0,0.0
+130,Colour features vs CNN embeddings,1,0.1
+130,Colour features vs Aesthetic Affinity Lens,2,0.2
+130,Pixel-level features vs CNN embeddings,0,0.0
+130,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+130,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+110,Colour features vs Pixel-level features,0,0.0
+110,Colour features vs CNN embeddings,1,0.1
+110,Colour features vs Aesthetic Affinity Lens,1,0.1
+110,Pixel-level features vs CNN embeddings,0,0.0
+110,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+110,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+138,Colour features vs Pixel-level features,0,0.0
+138,Colour features vs CNN embeddings,1,0.1
+138,Colour features vs Aesthetic Affinity Lens,1,0.1
+138,Pixel-level features vs CNN embeddings,1,0.1
+138,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+138,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+255,Colour features vs Pixel-level features,1,0.1
+255,Colour features vs CNN embeddings,1,0.1
+255,Colour features vs Aesthetic Affinity Lens,0,0.0
+255,Pixel-level features vs CNN embeddings,2,0.2
+255,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+255,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+295,Colour features vs Pixel-level features,1,0.1
+295,Colour features vs CNN embeddings,1,0.1
+295,Colour features vs Aesthetic Affinity Lens,1,0.1
+295,Pixel-level features vs CNN embeddings,4,0.4
+295,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+295,CNN embeddings vs Aesthetic Affinity Lens,5,0.5
+13,Colour features vs Pixel-level features,0,0.0
+13,Colour features vs CNN embeddings,2,0.2
+13,Colour features vs Aesthetic Affinity Lens,2,0.2
+13,Pixel-level features vs CNN embeddings,0,0.0
+13,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+13,CNN embeddings vs Aesthetic Affinity Lens,5,0.5
+127,Colour features vs Pixel-level features,1,0.1
+127,Colour features vs CNN embeddings,0,0.0
+127,Colour features vs Aesthetic Affinity Lens,3,0.3
+127,Pixel-level features vs CNN embeddings,0,0.0
+127,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+127,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+226,Colour features vs Pixel-level features,1,0.1
+226,Colour features vs CNN embeddings,1,0.1
+226,Colour features vs Aesthetic Affinity Lens,0,0.0
+226,Pixel-level features vs CNN embeddings,2,0.2
+226,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+226,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+40,Colour features vs Pixel-level features,0,0.0
+40,Colour features vs CNN embeddings,0,0.0
+40,Colour features vs Aesthetic Affinity Lens,2,0.2
+40,Pixel-level features vs CNN embeddings,0,0.0
+40,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+40,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+54,Colour features vs Pixel-level features,0,0.0
+54,Colour features vs CNN embeddings,3,0.3
+54,Colour features vs Aesthetic Affinity Lens,0,0.0
+54,Pixel-level features vs CNN embeddings,0,0.0
+54,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+54,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+80,Colour features vs Pixel-level features,5,0.5
+80,Colour features vs CNN embeddings,2,0.2
+80,Colour features vs Aesthetic Affinity Lens,3,0.3
+80,Pixel-level features vs CNN embeddings,1,0.1
+80,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+80,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+132,Colour features vs Pixel-level features,2,0.2
+132,Colour features vs CNN embeddings,0,0.0
+132,Colour features vs Aesthetic Affinity Lens,1,0.1
+132,Pixel-level features vs CNN embeddings,2,0.2
+132,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+132,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+70,Colour features vs Pixel-level features,0,0.0
+70,Colour features vs CNN embeddings,0,0.0
+70,Colour features vs Aesthetic Affinity Lens,1,0.1
+70,Pixel-level features vs CNN embeddings,0,0.0
+70,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+70,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+254,Colour features vs Pixel-level features,0,0.0
+254,Colour features vs CNN embeddings,1,0.1
+254,Colour features vs Aesthetic Affinity Lens,2,0.2
+254,Pixel-level features vs CNN embeddings,4,0.4
+254,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+254,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+108,Colour features vs Pixel-level features,1,0.1
+108,Colour features vs CNN embeddings,3,0.3
+108,Colour features vs Aesthetic Affinity Lens,1,0.1
+108,Pixel-level features vs CNN embeddings,1,0.1
+108,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+108,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+246,Colour features vs Pixel-level features,2,0.2
+246,Colour features vs CNN embeddings,0,0.0
+246,Colour features vs Aesthetic Affinity Lens,3,0.3
+246,Pixel-level features vs CNN embeddings,2,0.2
+246,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+246,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+231,Colour features vs Pixel-level features,0,0.0
+231,Colour features vs CNN embeddings,1,0.1
+231,Colour features vs Aesthetic Affinity Lens,2,0.2
+231,Pixel-level features vs CNN embeddings,0,0.0
+231,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+231,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+170,Colour features vs Pixel-level features,0,0.0
+170,Colour features vs CNN embeddings,0,0.0
+170,Colour features vs Aesthetic Affinity Lens,4,0.4
+170,Pixel-level features vs CNN embeddings,0,0.0
+170,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+170,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+144,Colour features vs Pixel-level features,0,0.0
+144,Colour features vs CNN embeddings,1,0.1
+144,Colour features vs Aesthetic Affinity Lens,1,0.1
+144,Pixel-level features vs CNN embeddings,0,0.0
+144,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+144,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+124,Colour features vs Pixel-level features,0,0.0
+124,Colour features vs CNN embeddings,2,0.2
+124,Colour features vs Aesthetic Affinity Lens,1,0.1
+124,Pixel-level features vs CNN embeddings,1,0.1
+124,Pixel-level features vs Aesthetic Affinity Lens,5,0.5
+124,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+191,Colour features vs Pixel-level features,5,0.5
+191,Colour features vs CNN embeddings,4,0.4
+191,Colour features vs Aesthetic Affinity Lens,4,0.4
+191,Pixel-level features vs CNN embeddings,5,0.5
+191,Pixel-level features vs Aesthetic Affinity Lens,6,0.6
+191,CNN embeddings vs Aesthetic Affinity Lens,7,0.7
+151,Colour features vs Pixel-level features,0,0.0
+151,Colour features vs CNN embeddings,1,0.1
+151,Colour features vs Aesthetic Affinity Lens,1,0.1
+151,Pixel-level features vs CNN embeddings,1,0.1
+151,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+151,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+233,Colour features vs Pixel-level features,0,0.0
+233,Colour features vs CNN embeddings,0,0.0
+233,Colour features vs Aesthetic Affinity Lens,2,0.2
+233,Pixel-level features vs CNN embeddings,0,0.0
+233,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+233,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+152,Colour features vs Pixel-level features,0,0.0
+152,Colour features vs CNN embeddings,0,0.0
+152,Colour features vs Aesthetic Affinity Lens,3,0.3
+152,Pixel-level features vs CNN embeddings,0,0.0
+152,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+152,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+160,Colour features vs Pixel-level features,1,0.1
+160,Colour features vs CNN embeddings,1,0.1
+160,Colour features vs Aesthetic Affinity Lens,1,0.1
+160,Pixel-level features vs CNN embeddings,0,0.0
+160,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+160,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+213,Colour features vs Pixel-level features,0,0.0
+213,Colour features vs CNN embeddings,2,0.2
+213,Colour features vs Aesthetic Affinity Lens,2,0.2
+213,Pixel-level features vs CNN embeddings,0,0.0
+213,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+213,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+10,Colour features vs Pixel-level features,5,0.5
+10,Colour features vs CNN embeddings,3,0.3
+10,Colour features vs Aesthetic Affinity Lens,2,0.2
+10,Pixel-level features vs CNN embeddings,3,0.3
+10,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+10,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+71,Colour features vs Pixel-level features,0,0.0
+71,Colour features vs CNN embeddings,0,0.0
+71,Colour features vs Aesthetic Affinity Lens,4,0.4
+71,Pixel-level features vs CNN embeddings,2,0.2
+71,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+71,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+24,Colour features vs Pixel-level features,1,0.1
+24,Colour features vs CNN embeddings,1,0.1
+24,Colour features vs Aesthetic Affinity Lens,2,0.2
+24,Pixel-level features vs CNN embeddings,1,0.1
+24,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+24,CNN embeddings vs Aesthetic Affinity Lens,5,0.5
+162,Colour features vs Pixel-level features,0,0.0
+162,Colour features vs CNN embeddings,1,0.1
+162,Colour features vs Aesthetic Affinity Lens,3,0.3
+162,Pixel-level features vs CNN embeddings,0,0.0
+162,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+162,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+248,Colour features vs Pixel-level features,0,0.0
+248,Colour features vs CNN embeddings,0,0.0
+248,Colour features vs Aesthetic Affinity Lens,4,0.4
+248,Pixel-level features vs CNN embeddings,1,0.1
+248,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+248,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+203,Colour features vs Pixel-level features,0,0.0
+203,Colour features vs CNN embeddings,0,0.0
+203,Colour features vs Aesthetic Affinity Lens,0,0.0
+203,Pixel-level features vs CNN embeddings,0,0.0
+203,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+203,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+252,Colour features vs Pixel-level features,0,0.0
+252,Colour features vs CNN embeddings,0,0.0
+252,Colour features vs Aesthetic Affinity Lens,0,0.0
+252,Pixel-level features vs CNN embeddings,1,0.1
+252,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+252,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+104,Colour features vs Pixel-level features,1,0.1
+104,Colour features vs CNN embeddings,0,0.0
+104,Colour features vs Aesthetic Affinity Lens,6,0.6
+104,Pixel-level features vs CNN embeddings,0,0.0
+104,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+104,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+57,Colour features vs Pixel-level features,2,0.2
+57,Colour features vs CNN embeddings,1,0.1
+57,Colour features vs Aesthetic Affinity Lens,1,0.1
+57,Pixel-level features vs CNN embeddings,0,0.0
+57,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+57,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+134,Colour features vs Pixel-level features,0,0.0
+134,Colour features vs CNN embeddings,3,0.3
+134,Colour features vs Aesthetic Affinity Lens,2,0.2
+134,Pixel-level features vs CNN embeddings,0,0.0
+134,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+134,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+117,Colour features vs Pixel-level features,0,0.0
+117,Colour features vs CNN embeddings,2,0.2
+117,Colour features vs Aesthetic Affinity Lens,3,0.3
+117,Pixel-level features vs CNN embeddings,0,0.0
+117,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+117,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+265,Colour features vs Pixel-level features,1,0.1
+265,Colour features vs CNN embeddings,0,0.0
+265,Colour features vs Aesthetic Affinity Lens,1,0.1
+265,Pixel-level features vs CNN embeddings,2,0.2
+265,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+265,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+299,Colour features vs Pixel-level features,0,0.0
+299,Colour features vs CNN embeddings,1,0.1
+299,Colour features vs Aesthetic Affinity Lens,0,0.0
+299,Pixel-level features vs CNN embeddings,1,0.1
+299,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+299,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+2,Colour features vs Pixel-level features,0,0.0
+2,Colour features vs CNN embeddings,0,0.0
+2,Colour features vs Aesthetic Affinity Lens,1,0.1
+2,Pixel-level features vs CNN embeddings,0,0.0
+2,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+2,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+230,Colour features vs Pixel-level features,3,0.3
+230,Colour features vs CNN embeddings,2,0.2
+230,Colour features vs Aesthetic Affinity Lens,1,0.1
+230,Pixel-level features vs CNN embeddings,3,0.3
+230,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+230,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+63,Colour features vs Pixel-level features,2,0.2
+63,Colour features vs CNN embeddings,0,0.0
+63,Colour features vs Aesthetic Affinity Lens,0,0.0
+63,Pixel-level features vs CNN embeddings,2,0.2
+63,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+63,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+157,Colour features vs Pixel-level features,0,0.0
+157,Colour features vs CNN embeddings,1,0.1
+157,Colour features vs Aesthetic Affinity Lens,0,0.0
+157,Pixel-level features vs CNN embeddings,0,0.0
+157,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+157,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+232,Colour features vs Pixel-level features,0,0.0
+232,Colour features vs CNN embeddings,0,0.0
+232,Colour features vs Aesthetic Affinity Lens,2,0.2
+232,Pixel-level features vs CNN embeddings,0,0.0
+232,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+232,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+237,Colour features vs Pixel-level features,0,0.0
+237,Colour features vs CNN embeddings,2,0.2
+237,Colour features vs Aesthetic Affinity Lens,5,0.5
+237,Pixel-level features vs CNN embeddings,0,0.0
+237,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+237,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+36,Colour features vs Pixel-level features,0,0.0
+36,Colour features vs CNN embeddings,1,0.1
+36,Colour features vs Aesthetic Affinity Lens,3,0.3
+36,Pixel-level features vs CNN embeddings,1,0.1
+36,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+36,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+16,Colour features vs Pixel-level features,0,0.0
+16,Colour features vs CNN embeddings,0,0.0
+16,Colour features vs Aesthetic Affinity Lens,3,0.3
+16,Pixel-level features vs CNN embeddings,1,0.1
+16,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+16,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+113,Colour features vs Pixel-level features,0,0.0
+113,Colour features vs CNN embeddings,1,0.1
+113,Colour features vs Aesthetic Affinity Lens,1,0.1
+113,Pixel-level features vs CNN embeddings,0,0.0
+113,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+113,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+102,Colour features vs Pixel-level features,0,0.0
+102,Colour features vs CNN embeddings,1,0.1
+102,Colour features vs Aesthetic Affinity Lens,0,0.0
+102,Pixel-level features vs CNN embeddings,2,0.2
+102,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+102,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+146,Colour features vs Pixel-level features,1,0.1
+146,Colour features vs CNN embeddings,2,0.2
+146,Colour features vs Aesthetic Affinity Lens,1,0.1
+146,Pixel-level features vs CNN embeddings,0,0.0
+146,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+146,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+131,Colour features vs Pixel-level features,3,0.3
+131,Colour features vs CNN embeddings,1,0.1
+131,Colour features vs Aesthetic Affinity Lens,2,0.2
+131,Pixel-level features vs CNN embeddings,1,0.1
+131,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+131,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+56,Colour features vs Pixel-level features,0,0.0
+56,Colour features vs CNN embeddings,1,0.1
+56,Colour features vs Aesthetic Affinity Lens,1,0.1
+56,Pixel-level features vs CNN embeddings,1,0.1
+56,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+56,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+267,Colour features vs Pixel-level features,0,0.0
+267,Colour features vs CNN embeddings,0,0.0
+267,Colour features vs Aesthetic Affinity Lens,4,0.4
+267,Pixel-level features vs CNN embeddings,5,0.5
+267,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+267,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+209,Colour features vs Pixel-level features,0,0.0
+209,Colour features vs CNN embeddings,1,0.1
+209,Colour features vs Aesthetic Affinity Lens,2,0.2
+209,Pixel-level features vs CNN embeddings,0,0.0
+209,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+209,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+34,Colour features vs Pixel-level features,0,0.0
+34,Colour features vs CNN embeddings,2,0.2
+34,Colour features vs Aesthetic Affinity Lens,4,0.4
+34,Pixel-level features vs CNN embeddings,0,0.0
+34,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+34,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+235,Colour features vs Pixel-level features,1,0.1
+235,Colour features vs CNN embeddings,0,0.0
+235,Colour features vs Aesthetic Affinity Lens,2,0.2
+235,Pixel-level features vs CNN embeddings,0,0.0
+235,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+235,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+184,Colour features vs Pixel-level features,0,0.0
+184,Colour features vs CNN embeddings,2,0.2
+184,Colour features vs Aesthetic Affinity Lens,1,0.1
+184,Pixel-level features vs CNN embeddings,0,0.0
+184,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+184,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+249,Colour features vs Pixel-level features,0,0.0
+249,Colour features vs CNN embeddings,1,0.1
+249,Colour features vs Aesthetic Affinity Lens,2,0.2
+249,Pixel-level features vs CNN embeddings,1,0.1
+249,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+249,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+43,Colour features vs Pixel-level features,3,0.3
+43,Colour features vs CNN embeddings,2,0.2
+43,Colour features vs Aesthetic Affinity Lens,3,0.3
+43,Pixel-level features vs CNN embeddings,3,0.3
+43,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+43,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+227,Colour features vs Pixel-level features,0,0.0
+227,Colour features vs CNN embeddings,0,0.0
+227,Colour features vs Aesthetic Affinity Lens,3,0.3
+227,Pixel-level features vs CNN embeddings,2,0.2
+227,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+227,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+140,Colour features vs Pixel-level features,0,0.0
+140,Colour features vs CNN embeddings,1,0.1
+140,Colour features vs Aesthetic Affinity Lens,2,0.2
+140,Pixel-level features vs CNN embeddings,0,0.0
+140,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+140,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+239,Colour features vs Pixel-level features,1,0.1
+239,Colour features vs CNN embeddings,0,0.0
+239,Colour features vs Aesthetic Affinity Lens,1,0.1
+239,Pixel-level features vs CNN embeddings,0,0.0
+239,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+239,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+96,Colour features vs Pixel-level features,1,0.1
+96,Colour features vs CNN embeddings,1,0.1
+96,Colour features vs Aesthetic Affinity Lens,0,0.0
+96,Pixel-level features vs CNN embeddings,5,0.5
+96,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+96,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+45,Colour features vs Pixel-level features,0,0.0
+45,Colour features vs CNN embeddings,2,0.2
+45,Colour features vs Aesthetic Affinity Lens,4,0.4
+45,Pixel-level features vs CNN embeddings,0,0.0
+45,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+45,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+37,Colour features vs Pixel-level features,3,0.3
+37,Colour features vs CNN embeddings,1,0.1
+37,Colour features vs Aesthetic Affinity Lens,3,0.3
+37,Pixel-level features vs CNN embeddings,1,0.1
+37,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+37,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+90,Colour features vs Pixel-level features,1,0.1
+90,Colour features vs CNN embeddings,2,0.2
+90,Colour features vs Aesthetic Affinity Lens,3,0.3
+90,Pixel-level features vs CNN embeddings,4,0.4
+90,Pixel-level features vs Aesthetic Affinity Lens,5,0.5
+90,CNN embeddings vs Aesthetic Affinity Lens,5,0.5
+264,Colour features vs Pixel-level features,4,0.4
+264,Colour features vs CNN embeddings,4,0.4
+264,Colour features vs Aesthetic Affinity Lens,2,0.2
+264,Pixel-level features vs CNN embeddings,4,0.4
+264,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+264,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+176,Colour features vs Pixel-level features,3,0.3
+176,Colour features vs CNN embeddings,1,0.1
+176,Colour features vs Aesthetic Affinity Lens,2,0.2
+176,Pixel-level features vs CNN embeddings,0,0.0
+176,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+176,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+221,Colour features vs Pixel-level features,0,0.0
+221,Colour features vs CNN embeddings,0,0.0
+221,Colour features vs Aesthetic Affinity Lens,3,0.3
+221,Pixel-level features vs CNN embeddings,0,0.0
+221,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+221,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+79,Colour features vs Pixel-level features,1,0.1
+79,Colour features vs CNN embeddings,0,0.0
+79,Colour features vs Aesthetic Affinity Lens,3,0.3
+79,Pixel-level features vs CNN embeddings,0,0.0
+79,Pixel-level features vs Aesthetic Affinity Lens,3,0.3
+79,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+292,Colour features vs Pixel-level features,3,0.3
+292,Colour features vs CNN embeddings,2,0.2
+292,Colour features vs Aesthetic Affinity Lens,5,0.5
+292,Pixel-level features vs CNN embeddings,5,0.5
+292,Pixel-level features vs Aesthetic Affinity Lens,5,0.5
+292,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+268,Colour features vs Pixel-level features,4,0.4
+268,Colour features vs CNN embeddings,4,0.4
+268,Colour features vs Aesthetic Affinity Lens,4,0.4
+268,Pixel-level features vs CNN embeddings,5,0.5
+268,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+268,CNN embeddings vs Aesthetic Affinity Lens,4,0.4
+285,Colour features vs Pixel-level features,2,0.2
+285,Colour features vs CNN embeddings,2,0.2
+285,Colour features vs Aesthetic Affinity Lens,3,0.3
+285,Pixel-level features vs CNN embeddings,2,0.2
+285,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+285,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+194,Colour features vs Pixel-level features,2,0.2
+194,Colour features vs CNN embeddings,0,0.0
+194,Colour features vs Aesthetic Affinity Lens,3,0.3
+194,Pixel-level features vs CNN embeddings,1,0.1
+194,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+194,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+18,Colour features vs Pixel-level features,2,0.2
+18,Colour features vs CNN embeddings,0,0.0
+18,Colour features vs Aesthetic Affinity Lens,2,0.2
+18,Pixel-level features vs CNN embeddings,0,0.0
+18,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+18,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+126,Colour features vs Pixel-level features,2,0.2
+126,Colour features vs CNN embeddings,1,0.1
+126,Colour features vs Aesthetic Affinity Lens,2,0.2
+126,Pixel-level features vs CNN embeddings,1,0.1
+126,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+126,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+287,Colour features vs Pixel-level features,0,0.0
+287,Colour features vs CNN embeddings,1,0.1
+287,Colour features vs Aesthetic Affinity Lens,2,0.2
+287,Pixel-level features vs CNN embeddings,0,0.0
+287,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+287,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+81,Colour features vs Pixel-level features,0,0.0
+81,Colour features vs CNN embeddings,0,0.0
+81,Colour features vs Aesthetic Affinity Lens,1,0.1
+81,Pixel-level features vs CNN embeddings,1,0.1
+81,Pixel-level features vs Aesthetic Affinity Lens,1,0.1
+81,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+149,Colour features vs Pixel-level features,2,0.2
+149,Colour features vs CNN embeddings,1,0.1
+149,Colour features vs Aesthetic Affinity Lens,2,0.2
+149,Pixel-level features vs CNN embeddings,3,0.3
+149,Pixel-level features vs Aesthetic Affinity Lens,4,0.4
+149,CNN embeddings vs Aesthetic Affinity Lens,4,0.4
+76,Colour features vs Pixel-level features,0,0.0
+76,Colour features vs CNN embeddings,0,0.0
+76,Colour features vs Aesthetic Affinity Lens,0,0.0
+76,Pixel-level features vs CNN embeddings,3,0.3
+76,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+76,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+168,Colour features vs Pixel-level features,0,0.0
+168,Colour features vs CNN embeddings,1,0.1
+168,Colour features vs Aesthetic Affinity Lens,2,0.2
+168,Pixel-level features vs CNN embeddings,0,0.0
+168,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+168,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+172,Colour features vs Pixel-level features,0,0.0
+172,Colour features vs CNN embeddings,2,0.2
+172,Colour features vs Aesthetic Affinity Lens,1,0.1
+172,Pixel-level features vs CNN embeddings,0,0.0
+172,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+172,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+225,Colour features vs Pixel-level features,1,0.1
+225,Colour features vs CNN embeddings,1,0.1
+225,Colour features vs Aesthetic Affinity Lens,2,0.2
+225,Pixel-level features vs CNN embeddings,0,0.0
+225,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+225,CNN embeddings vs Aesthetic Affinity Lens,3,0.3
+298,Colour features vs Pixel-level features,2,0.2
+298,Colour features vs CNN embeddings,1,0.1
+298,Colour features vs Aesthetic Affinity Lens,0,0.0
+298,Pixel-level features vs CNN embeddings,3,0.3
+298,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+298,CNN embeddings vs Aesthetic Affinity Lens,1,0.1
+177,Colour features vs Pixel-level features,0,0.0
+177,Colour features vs CNN embeddings,0,0.0
+177,Colour features vs Aesthetic Affinity Lens,1,0.1
+177,Pixel-level features vs CNN embeddings,0,0.0
+177,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+177,CNN embeddings vs Aesthetic Affinity Lens,0,0.0
+241,Colour features vs Pixel-level features,1,0.1
+241,Colour features vs CNN embeddings,1,0.1
+241,Colour features vs Aesthetic Affinity Lens,1,0.1
+241,Pixel-level features vs CNN embeddings,5,0.5
+241,Pixel-level features vs Aesthetic Affinity Lens,2,0.2
+241,CNN embeddings vs Aesthetic Affinity Lens,2,0.2
+31,Colour features vs Pixel-level features,0,0.0
+31,Colour features vs CNN embeddings,0,0.0
+31,Colour features vs Aesthetic Affinity Lens,0,0.0
+31,Pixel-level features vs CNN embeddings,0,0.0
+31,Pixel-level features vs Aesthetic Affinity Lens,0,0.0
+31,CNN embeddings vs Aesthetic Affinity Lens,2,0.2

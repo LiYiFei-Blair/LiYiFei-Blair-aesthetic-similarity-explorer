@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+pillow
+scikit-learn
+matplotlib
+torch
+torchvision
+requests
